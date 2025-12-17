@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python
+Pillow
+insightface
+onnxruntime  # or onnxruntime-gpu if you have NVIDIA GPU
+realesrgan
+basicsr
+scikit-learn
+stable-baselines3
